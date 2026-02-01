@@ -1,0 +1,7 @@
+{
+  "chunk_duration": 4.99,
+  "sample_rate": "44100",
+  "channels": "1",
+  "sample_format": "s16",
+  "output_format": "wav"
+}

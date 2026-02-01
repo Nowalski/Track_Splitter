@@ -1,0 +1,18 @@
+# SL Track Splitter Pro - Requirements
+# Install with: pip install -r requirements.txt
+
+# GUI Framework
+tkinter  # Usually comes with Python
+
+# Image processing for icon creation
+Pillow>=9.0.0
+
+# Executable builder
+pyinstaller>=5.0.0
+
+# Additional utilities
+pathlib  # Usually comes with Python
+threading  # Usually comes with Python
+json  # Usually comes with Python
+subprocess  # Usually comes with Python
+glob  # Usually comes with Python
